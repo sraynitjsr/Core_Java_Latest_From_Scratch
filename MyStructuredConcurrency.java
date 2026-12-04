@@ -1,7 +1,7 @@
 import java.util.concurrent.StructuredTaskScope;
 import java.util.concurrent.ExecutionException;
 
-public class MyMain {
+public class MyStructuredConcurrency {
 
     static String fetchUser() throws InterruptedException {
         Thread.sleep(1000);
