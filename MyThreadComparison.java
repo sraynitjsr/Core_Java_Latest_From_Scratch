@@ -1,4 +1,4 @@
-public class ThreadComparison {
+public class MyThreadComparison {
 
     public static void main(String[] args)
             throws InterruptedException {
